@@ -11,7 +11,7 @@ DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 # Cambiá este número por el ID del canal donde querés que responda TODOS los mensajes
-CANAL_ESPECIAL_ID = 1474171830196506787
+CANAL_ESPECIAL_ID = 1452081714599039088
 
 # Cuántos mensajes anteriores recuerda por canal
 MEMORIA_POR_CANAL = 1000
