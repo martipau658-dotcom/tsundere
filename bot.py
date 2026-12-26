@@ -117,7 +117,7 @@ async def on_message(message: discord.Message):
                 texto_usuario=contenido_limpio,
             )
             for parte in dividir_mensaje(respuesta):
-             await message.channel.send(...)
+             await message.channel.send("parte")
         except Exception as e:
             print(f"Error al responder: {e}")
             await message.channel.send("...")
