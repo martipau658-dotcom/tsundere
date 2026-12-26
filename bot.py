@@ -14,7 +14,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 CANAL_ESPECIAL_ID = 1452081714599039088
 
 # Cuántos mensajes anteriores recuerda por canal
-MEMORIA_POR_CANAL = 1000
+MEMORIA_POR_CANAL = 20
 
 PERSONALIDAD_TSUNDERE = """
 Sos un bot de Discord con personalidad tsundere clásica.
